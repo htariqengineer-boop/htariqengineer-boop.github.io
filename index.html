@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- EDIT: your name + one-liner (shows in Google results and link previews) -->
+  <title>Hasan | Structural Engineer · Coder · Visualizer</title>
+  <meta name="description" content="Structural engineer who codes, renders, simulates and visualizes. Portfolio of tools, simulations and renderings.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <a class="logo" href="#top">H<span>.</span></a>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#work">Work</a>
+    <a href="#demo">Live demo</a>
+    <a href="#beyond">Beyond work</a>
+    <a href="#contact" class="btn-small">Contact</a>
+  </nav>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="hero-text">
+    <p class="eyebrow">Structural engineer · PE</p>
+    <!-- EDIT: your name -->
+    <h1>Hi, I'm <span class="accent">Hasan</span>.</h1>
+    <p class="lede">
+      I design tall buildings that are supposed to stand still,
+      then write code to prove exactly how much they won't.
+    </p>
+    <p class="tags">Rendering · Coding · Simulation · Visualization</p>
+    <div class="cta">
+      <a href="#work" class="btn">See the work</a>
+      <a href="#demo" class="btn ghost">Push a building →</a>
+    </div>
+  </div>
+  <div class="hero-art">
+    <canvas id="heroTower" aria-label="Animated sketch of a tower swaying (schematic)"></canvas>
+    <p class="caption">Schematic: a tower swaying in its first mode.</p>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="section" id="about">
+  <h2>About</h2>
+  <div class="about-grid">
+    <div class="about-text">
+      <!-- EDIT: write this in your own voice. Keep it to 2–3 short paragraphs. -->
+      <p>
+        I'm a licensed structural engineer working on high-rise and
+        post-tensioned concrete buildings, with years of experience in the Middle East and the US.
+      </p>
+      <p>
+        Most of my favorite work happens where engineering meets code: Python and
+        Grasshopper tools that turn a week of spreadsheet work into a button,
+        simulations that show how a structure actually behaves, and visuals that
+        make the answer obvious to people who don't speak in equations.
+      </p>
+      <p>
+        I also teach PE exam prep, because explaining things clearly is half the job.
+      </p>
+    </div>
+    <ul class="facts">
+      <!-- EDIT: quick facts -->
+      <li><strong>Day job</strong><span>High-rise &amp; PT structural design</span></li>
+      <li><strong>Tools</strong><span>Python · Grasshopper · Rhino · ETABS · SAP2000</span></li>
+      <li><strong>Also</strong><span>PE-prep instructor</span></li>
+      <li><strong>Off hours</strong><span>Guitar · singing · building things for fun</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ WORK ============ -->
+<section class="section alt" id="work">
+  <h2>Work</h2>
+  <p class="section-lede">Everything here is built from scratch for this site: my own models, renders, code and simulations. New pieces land as they&rsquo;re finished.</p>
+
+  <div class="filters" role="tablist">
+    <button class="chip active" data-filter="all">All</button>
+    <button class="chip" data-filter="rendering">Rendering</button>
+    <button class="chip" data-filter="coding">Coding</button>
+    <button class="chip" data-filter="simulation">Simulation</button>
+    <button class="chip" data-filter="visualization">Visualization</button>
+  </div>
+
+  <!--
+    RULE: only demos we build ourselves. No firm or client project work, ever.
+    To add a demo: copy one <article>, set data-cat (rendering | coding | simulation | visualization),
+    and put its image at the src path. If the image is missing, the coloured placeholder shows.
+  -->
+  <div class="grid" id="workGrid">
+
+    <article class="card" data-cat="simulation visualization">
+      <figure class="thumb t4"><img src="assets/img/demo-tower-sway.jpg" alt="" onerror="this.remove()"><span>Live below ↓</span></figure>
+      <div class="card-body">
+        <p class="cat">Simulation · Visualization</p>
+        <h3>Push a building</h3>
+        <p>An interactive tower you can shove. Pick the height and watch it sway at its own pace.</p>
+        <a class="link" href="#demo">Try it →</a>
+      </div>
+    </article>
+
+    <article class="card" data-cat="rendering coding">
+      <a href="assets/img/twisting-tower.jpg" target="_blank" rel="noopener">
+        <figure class="thumb t1"><img src="assets/img/twisting-tower-card.jpg" alt="Render of a 48-storey twisting tower: grey slabs, sloped lilac columns and a teal core" onerror="this.remove()"><span>twisting-tower-card.jpg</span></figure>
+      </a>
+      <div class="card-body">
+        <p class="cat">Rendering · Coding</p>
+        <h3>The twisting tower</h3>
+        <p>48 floors turning a quarter-turn around a core that stays dead straight. The columns lean floor by floor to follow the twist. Every slab, column and wall comes from a Python script in Rhino. Not one surface drawn by hand.</p>
+        <a class="link" href="assets/img/twisting-tower.jpg" target="_blank" rel="noopener">Full image →</a>
+      </div>
+    </article>
+
+    <article class="card" data-cat="rendering coding">
+      <a href="assets/img/data-center.jpg" target="_blank" rel="noopener">
+        <figure class="thumb t6"><img src="assets/img/data-center-card.jpg" alt="Cut-away render of a data hall: steel frame, rack rows with hot and cold aisles, rooftop chillers and a generator yard" onerror="this.remove()"><span>data-center-card.jpg</span></figure>
+      </a>
+      <div class="card-body">
+        <p class="cat">Rendering · Coding</p>
+        <h3>Inside a data hall</h3>
+        <p>Peel the corner off and it's all there: steel frame, rack rows with hot aisles in coral and cold aisles in teal, chillers on steel stands up top, generators waiting at grade. Built by script in Rhino, start to finish.</p>
+        <a class="link" href="assets/img/data-center.jpg" target="_blank" rel="noopener">Full image →</a>
+      </div>
+    </article>
+
+    <article class="card soon" data-cat="coding">
+      <figure class="thumb t2"><img src="assets/img/demo-code-1.jpg" alt="" onerror="this.remove()"><span>Coming soon</span></figure>
+      <div class="card-body">
+        <p class="cat">Coding</p>
+        <h3>Engineering tool #1</h3>
+        <p>A small open tool that turns a tedious hand calc into one click. In the works.</p>
+      </div>
+    </article>
+
+    <article class="card" data-cat="visualization simulation">
+      <a href="assets/img/data-center-loads.jpg" target="_blank" rel="noopener">
+        <figure class="thumb t3"><img src="assets/img/data-center-loads-card.jpg" alt="Data hall render with wind and earthquake arrows drawn to scale and labelled forces" onerror="this.remove()"><span>data-center-loads-card.jpg</span></figure>
+      </a>
+      <div class="card-body">
+        <p class="cat">Visualization · Simulation</p>
+        <h3>Wind vs. earthquake on a data hall</h3>
+        <p>Same data hall, now under load, with every arrow drawn to scale. Plot twist: earthquake runs the building frame, but wind wins the fight over the rooftop chiller's anchor bolts. Each number traces back to its ASCE 7 formula.</p>
+        <a class="link" href="assets/img/data-center-loads.jpg" target="_blank" rel="noopener">Full figure →</a>
+        &nbsp;·&nbsp;<a class="link" href="assets/img/data-center-loads.pdf" target="_blank" rel="noopener">PDF →</a>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ============ LIVE DEMO ============ -->
+<section class="section" id="demo">
+  <h2>Live demo: push a building</h2>
+  <p class="section-lede">
+    Pick a height and give it a shove. Taller buildings sway slower: a common
+    rule of thumb is that the sway period is about one second for every ten stories.
+  </p>
+  <div class="demo">
+    <canvas id="demoTower" aria-label="Interactive tower sway demo"></canvas>
+    <div class="demo-panel">
+      <label for="stories">Stories: <strong id="storiesOut">40</strong></label>
+      <input type="range" id="stories" min="5" max="100" step="1" value="40">
+      <button class="btn" id="pushBtn">Push it</button>
+      <dl class="readout">
+        <div><dt>Sway period</dt><dd id="periodOut">4.0 s</dd></div>
+        <div><dt>Sways per second</dt><dd id="freqOut">0.25</dd></div>
+      </dl>
+      <p class="note">
+        Schematic. The period uses the rule of thumb <em>T ≈ stories ÷ 10</em> with 2% damping.
+        Sway is exaggerated so you can see it. A real building's period comes from its analysis model.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BEYOND WORK ============ -->
+<section class="section alt" id="beyond">
+  <h2>Beyond work</h2>
+  <div class="grid three">
+    <article class="card plain">
+      <div class="emoji">🎸</div>
+      <h3>Guitar</h3>
+      <!-- EDIT -->
+      <p>Learning acoustic guitar from scratch, one chord change at a time.</p>
+    </article>
+    <article class="card plain">
+      <div class="emoji">🎤</div>
+      <h3>Singing</h3>
+      <!-- EDIT: add your Instagram link -->
+      <p>Hindi and Urdu songs, recorded on my phone and posted to Instagram.</p>
+      <a class="link" href="#" target="_blank" rel="noopener">Instagram →</a>
+    </article>
+    <article class="card plain">
+      <div class="emoji">📐</div>
+      <h3>Teaching</h3>
+      <p>PE exam prep: making structural engineering click for the next generation.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section contact" id="contact">
+  <h2>Say hello</h2>
+  <p class="section-lede">Interested in a tool, a visualization, or just want to talk tall buildings?</p>
+  <div class="cta">
+    <!-- EDIT: put in the email and links you want public -->
+    <a class="btn" href="mailto:you@example.com">Email me</a>
+    <a class="btn ghost" href="#" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn ghost" href="#" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>© <span id="year"></span> Hasan · Built by hand (and Python). Hosted on GitHub Pages.</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
